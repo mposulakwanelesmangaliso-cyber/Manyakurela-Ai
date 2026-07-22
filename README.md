@@ -98,17 +98,4 @@ Testing & deployment pipeline. Estimated team: product manager, 2 frontend engin
 Rollout & testing
 Alpha: internal employees only — iterate on prompts and UX.
 Beta: selected customers with different industries (sales, support, ops).
-Production: staged rollout with monitoring and escalation path for issues.
-Testing: unit, integration, and e2e tests; adversarial prompts and red-team for safety.
-Metrics and KPIs
-Time saved per user (estimated vs. actual).
-Draft acceptance rate (how often users send AI drafts without major edits).
-User retention and DAU/MAU.
-Average response time to generate drafts.
-Safety metrics: flagged outputs, policy violations prevented.
-Business metrics: reduction in average response latency, adoption across teams.
-Example API endpoints (minimal)
-POST /generate-email {context, prompt, tone, length, recipientMeta}
-POST /send-draft {draftId, schedule, approval}
-GET /templates
-POST /integrations/oauth-callback
+
